@@ -1,2 +1,1 @@
-In this workshop we will cover the basics of git and github.
-
+My id number is 25cs030.
